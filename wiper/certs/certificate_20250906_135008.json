@@ -1,0 +1,22 @@
+{
+  "algorithm": "AES-256-GCM (Cryptographic Erase demonstration)",
+  "encrypted_file_sha256": "447e291972becf5231a4aabbbec2acf3061172c62ee96350a8d7a5fd04857777",
+  "encrypted_size_bytes": 66,
+  "file": "C:\\Users\\gubba\\Documents\\wiper\\secret.txt",
+  "issued_at": "2025-09-06T13:50:08.261887+05:30",
+  "nist_claim": "Implements the CE concept by destroying the only copy of the DEK after encrypting data.",
+  "operator": "Your Name / Org",
+  "original_size_bytes": 38,
+  "policy_references": [
+    "NIST SP 800-88 (Cryptographic Erase as a Purge method)",
+    "FIPS 197 (AES)",
+    "NIST SP 800-38D (GCM)",
+    "FIPS 186-5 (Digital Signatures: ECDSA)"
+  ],
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAE+xiRs61LMbgBlM80IpYdU+CrRjjP\nWBRRkDFkZDp9obFDbI248QcWg0qJuUO+TwJGe2X9Q6E6ECPjp195lFi0WA==\n-----END PUBLIC KEY-----\n",
+  "schema": "org.example.cryptowipe.cert.v1",
+  "signature_b64u": "MEYCIQCHbwLSu5H7j18Qgi7Cg9KCa1q4jYJmZCUF9oiDLvpcPAIhAKpNKPUCeelsstNcMDLPA6EZwX_9R6kYqh4cxA3VszP9",
+  "signing_algorithm": "ECDSA P-256 with SHA-256",
+  "signing_pubkey_fingerprint_sha256": "311c5403c69a7412b0fa371d15da53ed7f719d52cfd1c50af02444d06f21b0aa",
+  "timezone": "India Standard Time"
+}

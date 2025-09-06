@@ -1,0 +1,17 @@
+Title: Cryptographic Erasure for SSD-era Sanitization (Prototype Demo)
+1) Problem
+   - Legacy overwrite methods (e.g., 3/7/35 passes) are slow and unreliable on SSDs due to wear‑levelling and over‑provisioning.
+   - Organizations need **auditable** evidence of sanitization.
+2) Why Existing Solutions Fail
+   - Gutmann patterns are obsolete on modern media.
+   - ATA Secure Erase is device‑specific; verification can be non‑uniform across vendors.
+3) Our Solution (CE)
+   - Encrypt data with AES‑256‑GCM; **destroy the only DEK**.
+   - Produce a **digitally‑signed certificate** (JSON + PDF with detached signature).
+4) Live Demo
+   - Run `wipe.py` on a sample file; show JSON and PDF.
+   - Run `verify.py` to validate signature and recomputed hash.
+5) Future Scope
+   - Streamed encryption of large files; optional S/MIME or CMS‑wrapped certs.
+   - Device‑level CE using NVMe Sanitize / Crypto Erase (admin privileges, test harness).
+   - Hardware‑backed keys (TPM/HSM), passphrase‑protected private keys.
